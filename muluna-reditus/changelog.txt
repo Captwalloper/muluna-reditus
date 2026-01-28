@@ -1,0 +1,21 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.2
+Date: 01. 28. 2026
+  Info:
+    - Added changelog. Because I wanted to: that greyed out button on the UI annoyed me xD.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.1
+Date: 01. 28. 2026
+  Optimizations:
+    - Removed all the unnecessary files from the zip. (Before I zipped EVERYTHING... oops)
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 01. 28. 2026
+  Features:
+    - Mod page, because this was the first published version.
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 01. 27. 2026
+  Major Features:
+    - Everything.
+    - Never published. Should only be a git commit and overwritten bits on my desktop.
