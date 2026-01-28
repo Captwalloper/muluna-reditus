@@ -1,4 +1,4 @@
-local ssp = data.raw["item"]["space-science-pack"]
+local ssp = table.deepcopy(data.raw["recipe"]["space-science-pack"])
 
 data:extend({
   {
@@ -27,7 +27,7 @@ data:extend({
     type = "recipe",
     name = "space-science-noluna",
     enabled = true,
-    energy_required = ssp.energy_required * 2,
+    energy_required = ssp.energy_required * 4,
     ingredients = ssp.ingredients,
     results = ssp.results,
     icon = ssp.icon,

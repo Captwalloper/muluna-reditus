@@ -34,7 +34,8 @@ I made this mod for me. If you like it... good for you!
 Writing this part for future me. Anyone else who wants to study/customize/canabalize this mod... good for you!
 To test the mod:
 1. Ensure Muluna mod is loaded
-2. `"C:\Program Files\7-Zip\7z.exe" -r "%userprofile%\AppData\Roaming\Factorio\mods\Muluna_Reditus_0.1.0.zip" "%cd%"`
+2. `"C:\Program Files\7-Zip\7z.exe" a "%userprofile%\AppData\Roaming\Factorio\mods\muluna-reditus_0.1.0.zip" "%cd%"`
+3. Launch Factorio
 
 
 ## License
