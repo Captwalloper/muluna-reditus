@@ -37,7 +37,7 @@ Writing this part for future me. Anyone else who wants to study/customize/canaba
 
 1. Ensure Muluna mod is loaded
 2. Check the version in info.json -- make sure it matches in the following command
-3. cd into muluna-reditus inner and run `"C:\Program Files\7-Zip\7z.exe" a "%userprofile%\AppData\Roaming\Factorio\mods\muluna-reditus_1.0.2.zip" "%cd%"`
+3. cd into muluna-reditus inner and run `"C:\Program Files\7-Zip\7z.exe" a "%userprofile%\AppData\Roaming\Factorio\mods\muluna-reditus_1.0.3.zip" "%cd%"`
 4. Launch Factorio
 
 ### To publish updates:
